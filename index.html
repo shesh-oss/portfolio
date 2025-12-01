@@ -1,0 +1,191 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Sheshadri | Portfolio</title>
+
+    <!-- Main CSS -->
+    <link rel="stylesheet" href="styles.css" />
+
+    <!-- Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <!-- ===== HEADER ===== -->
+    <header>
+        <h1 class="logo">Sheshadri | Developer Portfolio</h1>
+    </header>
+
+    <!-- ===== NAVBAR ===== -->
+    <nav class="navbar">
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+    </nav>
+
+    <!-- ===== HORIZONTAL SCROLL CONTAINER ===== -->
+    <div class="section-container">
+
+        <!-- HOME -->
+        <section id="home" class="hero">
+            <div class="hero-content">
+                <img
+                    src="https://icons.veryicon.com/png/o/miscellaneous/user-avatar/user-avatar-male-1.png"
+                    alt="myphoto" />
+
+                <h2>Hey, I’m Sheshadri</h2>
+                <p class="subtitle">
+                    Computer Science And Design Engineer &nbsp;|&nbsp; Developer &nbsp;|&nbsp; Learner
+                </p>
+
+                <div class="social-icons">
+                    <a href="https://github.com/shesh-oss" target="_blank">
+                        <i class="fab fa-github"></i>
+                    </a>
+
+                    <a href="https://www.linkedin.com/in/sheshadri-tavag-9140a2265?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app" target="_blank">
+                        <i class="fab fa-linkedin"></i>
+                    </a>
+
+                    <a href="mailto:sheshadri7188@gmail.com">
+                        <i class="fas fa-envelope"></i>
+                    </a>
+                </div>
+            </div>
+
+            <div class="snapshot-card">
+                <p class="snapshot-text">
+                    A snapshot of my journey,<br>
+                    strengths, and achievements.
+                </p>
+
+                <a href="assets/resume.pdf" download class="resume-btn">
+                    📄 Download Resume
+                </a>
+            </div>
+        </section>
+
+        <!-- ABOUT -->
+        <section id="about" class="aboutme">
+            <h2>About Me</h2>
+
+            <p>
+                I am Sheshadri, a curious and driven individual with a strong passion for technology and engineering.
+                My academic journey began at Chandrakant Patil English Medium School, where I built a strong foundation
+                in learning, discipline, and creativity. I continued my education at Ramabai Jahagirdhar PU College of
+                Science, a place that strengthened my interest in scientific thinking and problem-solving.
+            </p>
+
+            <p>
+                Today, I am pursuing my engineering degree at PDA College of Engineering, where I am exploring the world
+                of Computer Science in depth. I enjoy building projects, learning new technologies, and improving my skills
+                through hands-on experience. Whether it’s developing websites, solving complex problems, or understanding
+                how systems work behind the scenes, I love challenging myself and growing every day.
+            </p>
+
+            <p>
+                I actively focus on Data Structures and Algorithms because strong problem-solving skills form the core of
+                great engineering. Alongside this, I’m deeply involved in web development—creating applications that are
+                both functional and visually appealing. From front-end interfaces to back-end logic, I enjoy the full-stack
+                workflow and building products that users can instantly interact with.
+            </p>
+
+            <p>
+                Every project I work on teaches me something new, pushes me to think differently, and strengthens my
+                engineering mindset. My goal is to keep improving, keep building, and explore how technology can make life
+                simpler and smarter.
+            </p>
+        </section>
+
+        <!-- PROJECTS -->
+        <section id="projects">
+            <h2>Projects</h2>
+
+            <div class="project-grid">
+                <div class="project-card">
+                    <h3>1. Smart Baby Incubator System</h3>
+                    <p>IoT-based project for neonatal health monitoring with automation and alerts.</p>
+
+                    <h3>2. Hand Gesture Control On Device Using Python</h3>
+                    <p>
+                        Controlling device functions such as volume and webcam photo/video capturing using hand gestures.
+                    </p>
+
+                    <h3>3. Colour Image Processing</h3>
+                    <p>Processed images into RGB channels and different colour models.</p>
+                    <p>
+                        GitHub:
+                        <a href="https://github.com/shesh-oss/Color-Image-Processing">
+                            Click for GitHub Repo
+                        </a>
+                    </p>
+                </div>
+
+                <div class="project-card">
+                    <h3>About Portfolio Website</h3>
+                    <p>
+                        This very site you are on is coded to showcase my web development skills. I’m curious about
+                        learning modern web development tools which make development easier. This website was coded using
+                        the Brackets editor, which previews the output live while you code.
+                    </p>
+                    <a href="https://brackets.io/?lang=en" target="_blank">Learn more about Brackets</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- CONTACT -->
+        <section id="contact" class="contact-section">
+            <h2>Contact</h2>
+            <p class="contact-intro">Let’s connect — I'm curious to share ideas and learn!</p>
+
+            <ul>
+                <li>Email: <a href="mailto:sheshadri7188@gmail.com">sheshadri7188@gmail.com</a></li>
+                <li>GitHub: <a href="https://github.com/shesh-oss">github.com/shesh-oss</a></li>
+                <li>LinkedIn: <a href="https://www.linkedin.com/in/sheshadri-tavag-9140a2265?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app">linkedin.com/in/SheshadriTavag</a></li>
+                <li>Instagram: <a href="https://www.instagram.com/sheshadrii_/">@sheshadrii_</a></li>
+                <li>Contact: +91 9902049154</li>
+            </ul>
+        </section>
+        
+    </div><!-- END SECTION CONTAINER -->
+
+    <!-- Smooth scroll to horizontal sections on single click -->
+    <script>
+        document.addEventListener('DOMContentLoaded', function () {
+            const links = document.querySelectorAll('.navbar a[href^="#"]');
+            
+            links.forEach(link => {
+                link.addEventListener('click', function (e) {
+                    e.preventDefault();
+                    const targetId = this.getAttribute('href').substring(1);
+                    const target = document.getElementById(targetId);
+                    
+                    if (target) {
+                        target.scrollIntoView({
+                            behavior: 'smooth',
+                            block: 'nearest',
+                            inline: 'start'
+                        });
+                    }
+                });
+            });
+        });
+
+        const container = document.querySelector('.section-container');
+        container.addEventListener('wheel', (e) => {
+            e.preventDefault();
+            container.scrollBy({
+                left: e.deltaY,
+                behavior: 'smooth'
+            });
+        }, { passive: false });
+    </script>
+
+</body>
+</html>
